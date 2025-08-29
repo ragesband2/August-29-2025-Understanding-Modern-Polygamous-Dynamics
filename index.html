@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationship Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(
+                transparent,
+                rgba(255, 255, 255, 0.1),
+                transparent 60%
+            );
+            animation: rotate 4s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .image-container {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .glow-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: saturate(1.5);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            0% {
+                filter: saturate(1.5) hue-rotate(0deg) drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+            }
+            100% {
+                filter: saturate(2) hue-rotate(180deg) drop-shadow(0 0 20px rgba(255, 255, 255, 0.8));
+            }
+        }
+
+        .clickable-text {
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .clickable-text:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.05);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 0;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Custom styles for specific cards */
+        .green-flag { background-color: rgba(34, 197, 94, 0.2); }
+        .red-flag { background-color: rgba(239, 68, 68, 0.2); }
+        .neutral { background-color: rgba(156, 163, 175, 0.2); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Polygamy Relationships</h1>
+            <p class="subtitle">Understanding Modern Polygamous Dynamics</p>
+        </header>
+
+        <div class="content-grid">
+            <!-- Green Flags Card -->
+            <div class="card green-flag">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/greenflags/400/200.jpg" alt="Healthy Polygamy" class="glow-image">
+                </div>
+                <div class="clickable-text" data-text="Green flags in polygamy include open communication, mutual respect, equal commitment, and legal transparency. These relationships thrive on trust and shared values.">🟢 Healthy Polygamy Signs</div>
+                <div class="clickable-text" data-text="Consensual arrangements where all partners understand and agree to the structure demonstrate emotional maturity and strong boundaries.">🤝 Mutual Agreement</div>
+                <div class="clickable-text" data-text="When everyone's needs are met without coercion, these relationships can provide unparalleled support networks and shared responsibilities.">🌱 Growth Opportunities</div>
+            </div>
+
+            <!-- Concubinage vs Adultery Card -->
+            <div class="card neutral">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/concubinage/400/200.jpg" alt="Concubinage vs Adultery" class="glow-image">
+                </div>
+                <div class="clickable-text" data-text="Concubinage refers to historically recognized secondary marriages, while adultery involves secret infidelity violating existing monogamous agreements.">⚖️ Legal Distinctions</div>
+                <div class="clickable-text" data-text="In modern contexts, consensual non-monogamy differs significantly from deceptive cheating which breaks trust and commitment.">🔍 Transparency Matters</div>
+                <div class="clickable-text" data-text="Understanding these differences helps navigate complex relationship dynamics with clarity and integrity.">💡 Clarity in Boundaries</div>
+            </div>
+
+            <!-- Red Flags Card -->
+            <div class="card red-flag">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/redflags/400/200.jpg" alt="Relationship Warning Signs" class="glow-image">
+                </div>
+                <div class="clickable-text" data-text="Warning signs include unequal power dynamics, lack of consent from all parties, financial exploitation, and emotional manipulation.">🚩 Danger Signals</div>
+                <div class="clickable-text" data-text="Any arrangement where one partner controls others through fear or dependency represents abusive dynamics, not healthy polygamy.">⛔ Control Issues</div>
+                <div class="clickable-text" data-text="Recognizing these red flags early can prevent long-term harm and promote genuine relationship health.">🚀 Early Intervention</div>
+            </div>
+
+            <!-- Monogamy vs Bigamy Card -->
+            <div class="card neutral">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/monogamy/400/200.jpg" alt="Relationship Structures" class="glow-image">
+                </div>
+                <div class="clickable-text" data-text="Monogamy involves exclusive partnership with one person, while bigamy illegally marries multiple people simultaneously without disclosure.">🔐 Legal Frameworks</div>
+                <div class="clickable-text" data-text="Ethical non-monogamy requires full transparency and informed consent from all involved parties, unlike criminal deception.">✅ Informed Consent</div>
+                <div class="clickable-text" data-text="Understanding these distinctions protects individuals from legal consequences and emotional trauma.">🛡️ Protection Strategies</div>
+            </div>
+
+            <!-- Success Stories Card -->
+            <div class="card green-flag">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/success/400/200.jpg" alt="Successful Polygamy" class="glow-image">
+                </div>
+                <div class="clickable-text" data-text="Successful polygamous relationships feature robust communication systems, regular check-ins, and conflict resolution protocols that honor all participants.">🎯 Communication Systems</div>
+                <div class="clickable-text" data-text="These families often develop unique support structures where children benefit from multiple parental figures and diverse perspectives.">👨‍👩‍👧‍👦 Family Benefits</div>
+                <div class="clickable-text" data-text="When built on equality and respect, such arrangements can provide economic stability and shared life goals that strengthen the entire unit.">💪 Collective Strength</div>
+            </div>
+
+            <!-- Moving On From Toxic Patterns Card -->
+            <div class="card red-flag">
+                <div class="image-container">
+                    <img src="https://picsum.photos/seed/toxic/400/200.jpg" alt="Toxic Relationship Patterns" class="glow-image">
+                </div>
+                <div class="clickable-text" data-text="Moving beyond toxic patterns requires recognizing when arrangements cause more harm than good, setting clear boundaries, and seeking professional guidance.">🔄 Healing Processes</div>
+                <div class="clickable-text" data-text="Sometimes the healthiest choice is to end damaging dynamics and pursue relationships based on mutual respect and autonomy.">🚪 Exit Strategies</div>
+                <div class="clickable-text" data-text="Recovery involves rebuilding self-worth, establishing independent identities, and learning healthier interaction models for future connections.">🌈 Renewal Pathways</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>© 2023 Polygamy Relationship Guide | Click any text or image to hear AI explanations</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        // Function to speak text
+        function speakText(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Add voice selection logic here if needed
+            // utterance.voice = ... 
+            
+            synth.speak(utterance);
+        }
+
+        // Add click event listeners to all clickable elements
+        document.querySelectorAll('.clickable-text').forEach(element => {
+            element.addEventListener('click', () => {
+                const textToSpeak = element.getAttribute('data-text');
+                speakText(textToSpeak);
+                
+                // Visual feedback
+                element.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    element.style.transform = '';
+                }, 150);
+            });
+        });
+
+        // Add click event listeners to images
+        document.querySelectorAll('.glow-image').forEach(image => {
+            image.addEventListener('click', () => {
+                const relatedText = image.closest('.card').querySelector('.clickable-text').getAttribute('data-text');
+                speakText(relatedText);
+                
+                // Visual feedback
+                image.style.filter = 'brightness(1.2) saturate(2)';
+                setTimeout(() => {
+                    image.style.filter = '';
+                }, 300);
+            });
+        });
+
+        // Add keyboard accessibility
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                const focusedElement = document.activeElement;
+                if (focusedElement.classList.contains('clickable-text') || 
+                    focusedElement.classList.contains('glow-image')) {
+                    focusedElement.click();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
